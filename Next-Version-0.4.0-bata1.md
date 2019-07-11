@@ -1,3 +1,4 @@
 ## API変更
-APIの大幅な変更(特にネームスペース)
+APIの大幅な変更
 DrawableObjectがDrawableComponentに移行
+コンポーネント思考を強化
