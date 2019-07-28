@@ -1,0 +1,3 @@
+* Sceneのハッシュ管理を廃止してGuidで管理するように
+* ComponentがGameObjectのなかに入れ子になっているのを変更。
+(具体的には、IComponentにIObjectを実装し、Sceneで全て管理しGameObjectへの参照はGuidでアタッチする。)
